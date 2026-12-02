@@ -1,6 +1,6 @@
 # Snowflake Cortex AI - Architecture and design rationale
 
-*Last updated: 2026-11-07 · commit 2edefc322*
+*Last updated: 2026-12-02 · commit c2f7a6232*
 
 ## 1. Purpose and scope
 
@@ -24,14 +24,9 @@ claim about that beyond the statement above.
 
 The project has no application code. It is a set of SQL scripts and one walkthrough, all executed inside Snowflake.
 
-```mermaid
-graph LR
-    setup["00 setup - SQL, USERADMIN then SYSADMIN"] -->|creates| db[("CORTEX_TUTORIAL_DB.PUBLIC - Snowflake tables")]
-    db -->|feeds text to| fn["01-04 scripts - AI_COMPLETE, AI_CLASSIFY, - AI_EXTRACT, AI_SENTIMENT"]
-    fn -->|calls| llm["Cortex hosted LLMs - Snowflake service"]
-    gov["05 access control - GRANT, SQL"] -->|authorises| fn
-    usage["06 usage monitoring - ACCOUNT_USAGE view"] -->|reads credits from| llm
-```
+![Architecture at a glance diagram](diagrams/architecture-at-a-glance.png)
+
+Diagram source: [architecture-at-a-glance.drawio](diagrams/architecture-at-a-glance.drawio)
 
 Script 00 creates three small tables of invented text. Scripts 01 to 04 each call one function. Script 05 shows the
 grants that let a role call them, and script 06 reads the usage view that reports what they cost.
