@@ -196,7 +196,7 @@ Data Scientists to add intelligence to their workflows.
 ## 📖 Additional Resources
 
 - [Cortex AI Functions Documentation](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)
-- [Quick Start - Getting Started with Cortex AI](https://quickstarts.snowflake.com/guide/getting_started_with_snowflake_cortex/)
+- [Snowflake docs - Cortex AI Functions](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)
 - [Cortex AI Functions: Images](https://docs.snowflake.com/en/user-guide/snowflake-cortex/ai-images)
 - [Cortex AI Functions: Documents](https://docs.snowflake.com/en/user-guide/snowflake-cortex/ai-documents)
 
